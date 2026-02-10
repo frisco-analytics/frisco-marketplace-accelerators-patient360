@@ -2,6 +2,8 @@
 
 Acces Solution : [GitHub Repository: frisco-marketplace-accelerators-patient360](https://github.com/frisco-analytics/frisco-marketplace-accelerators-patient360)
 
+> **Note:** If you want to explore full MDM (Master Data Management) on Databricks, connect with Frisco Analytics.
+
 ## Project Overview
 
 The **patient_360** project aims to create a comprehensive, unified view of patient data by integrating information from multiple healthcare sources. This 360-degree patient profile enables healthcare providers, analysts, and researchers to gain deeper insights into patient health, improve care coordination, and support data-driven decision-making.

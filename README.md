@@ -1,34 +1,39 @@
-# Frisco Analytics Documentation
+# Patient 360
 
-## Overview
-Frisco Analytics provides comprehensive tools and insights for data-driven decision-making in the healthcare sector, focusing on patient data analytics.
+Acces Solution : [GitHub Repository: frisco-marketplace-accelerators-patient360](https://github.com/frisco-analytics/frisco-marketplace-accelerators-patient360)
 
-## Features
-- Advanced patient data analytics
-- Real-time reporting
-- Integration with various data sources
+## Project Overview
 
-## Code References
-```python
-# Example code snippet for data analysis
-import pandas as pd
+The **patient_360** project aims to create a comprehensive, unified view of patient data by integrating information from multiple healthcare sources. This 360-degree patient profile enables healthcare providers, analysts, and researchers to gain deeper insights into patient health, improve care coordination, and support data-driven decision-making.
 
-# Load patient data
-data = pd.read_csv('patient_data.csv')
+## Objectives
 
-# Perform analysis
-summary = data.describe()
-print(summary)
-```
+- **Data Integration:** Aggregate patient data from electronic health records (EHR), lab results, prescriptions, insurance claims, and other relevant sources.
+- **Data Quality & Governance:** Ensure data accuracy, consistency, and compliance with healthcare regulations (e.g., HIPAA).
+- **Analytics & Reporting:** Enable advanced analytics, reporting, and visualization to support clinical and operational use cases.
+- **Patient Insights:** Provide a holistic view of each patient, including demographics, medical history, treatments, and outcomes.
 
-## Support Information
-For support, inquiries, or issues, please reach out to our team at [support@friscoanalytics.com](mailto:support@friscoanalytics.com).
+## Key Features
 
-## License
-This project is licensed under the MIT License - see the LICENSE file for details.
+- **Unified Patient Profiles:** Consolidate disparate data into a single, accessible patient record.
+- **Data Lakehouse Architecture:** Leverage Databricks and lakehouse technology for scalable data storage, processing, and analytics.
+- **Data Pipelines:** Automate data ingestion, transformation, and enrichment using robust ETL/ELT workflows.
+- **Security & Privacy:** Implement strong access controls and data masking to protect sensitive patient information.
+- **Collaboration:** Facilitate data sharing and collaboration among healthcare teams while maintaining data integrity.
 
-## Contributors
-- Your Name  
-- Collaborator's Name  
+## Technologies Used
 
-*Last updated on 2026-02-10 14:13:45 UTC*
+- **Databricks Lakehouse Platform**
+- **Delta Lake for data storage and versioning**
+- **Apache Spark for distributed data processing**
+- **Unity Catalog for data governance**
+- **Python, SQL, and other analytics tools**
+
+## Benefits
+
+- Improved patient care through better data visibility
+- Enhanced operational efficiency for healthcare providers
+- Support for research, population health management, and regulatory reporting
+- Scalable and secure data infrastructure
+
+---
